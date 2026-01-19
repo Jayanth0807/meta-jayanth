@@ -1,0 +1,24 @@
+From 28f3b56c28c3a94947470e3d3e526b7b7fa2db21 Mon Sep 17 00:00:00 2001
+From: jayanth0807 <jayanth0807@gmail.com>
+Date: Wed, 26 Nov 2025 16:10:21 +0530
+Subject: [PATCH] modified
+
+---
+ hello.c | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/hello.c b/hello.c
+index ffbdb60..f132e29 100644
+--- a/hello.c
++++ b/hello.c
+@@ -4,6 +4,7 @@
+ int main()
+ {
+ 	printf("Before pushing the hello world");
++	printf("Modified");
+ 	printf("Hello from the git repository\n");
+ 	return 0;
+ }
+-- 
+2.34.1
+
